@@ -1,0 +1,2 @@
+for (;;);{"__ar":1,"error":1357004,"errorSummary":"Sorry, something went wrong","errorDescription":"Please try closing and re-opening your browser window.","payload":null,"hsrp":{"hblp":{"consistency":{"rev":1}}},"lid":"REDACTED"}
+{"data":{"node":{"id":"1100000000000009","__typename":"Video","playable_duration_in_ms":"twelve","feedback":{"reaction_count":{"count":[1,2]},"share_count":null},"owner":null,"preferred_thumbnail":{"image":null}}}}

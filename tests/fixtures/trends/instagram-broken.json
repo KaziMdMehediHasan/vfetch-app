@@ -1,0 +1,3 @@
+for (;;);{"items":[{"media":{"pk":"1","code":"DAbcdEf0009","media_type":2,"play_count":"lots","like_count":null,"user":"not an object","image_versions2":{"candidates":"nope"}}}],"status":"ok"}
+{"message":"checkpoint_required","status":"fail"}
+{this line is not json at all

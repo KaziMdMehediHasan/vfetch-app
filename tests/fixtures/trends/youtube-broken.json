@@ -1,0 +1,2 @@
+)]}'
+{"onResponseReceivedActions":[{"appendContinuationItemsAction":{"continuationItems":[{"richItemRenderer":{"content":{"videoRenderer":{"videoId":12345,"viewCountText":{"simpleText":"3 days ago"},"title":null,"thumbnail":"nope"}}}},{"richItemRenderer":{"content":{"shortsLockupViewModel":{"onTap":{"innertubeCommand":{"reelWatchEndpoint":{"videoId":"tooShort"}}},"overlayMetadata":{"secondaryText":{"content":"4.5M views"}}}}}}]}}]}

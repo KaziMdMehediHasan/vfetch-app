@@ -1,0 +1,58 @@
+{
+  "statusCode": 0,
+  "hasMore": true,
+  "itemList": [
+    {
+      "id": "7440000000000000001",
+      "desc": "How we cut our SaaS onboarding from 9 steps to 2 #saas #startup #productdesign",
+      "createTime": 1764400000,
+      "locationCreated": "US",
+      "video": {
+        "id": "7440000000000000001",
+        "height": 1024,
+        "width": 576,
+        "duration": 34,
+        "ratio": "540p",
+        "cover": "https://p16-sign.tiktokcdn-us.com/obj/tos-useast5-p-0000-tx/cover_a?x-expires=1764500000&x-signature=REDACTED",
+        "originCover": "https://p16-sign.tiktokcdn-us.com/obj/tos-useast5-p-0000-tx/origin_a?x-expires=1764500000&x-signature=REDACTED",
+        "dynamicCover": "https://p16-sign.tiktokcdn-us.com/obj/tos-useast5-p-0000-tx/dyn_a?x-expires=1764500000&x-signature=REDACTED"
+      },
+      "author": {
+        "id": "6800000000000000001",
+        "uniqueId": "founder_one",
+        "nickname": "Founder One",
+        "avatarThumb": "https://p16-sign.tiktokcdn-us.com/avatar_a.jpeg?x-expires=1764500000&x-signature=REDACTED",
+        "verified": false
+      },
+      "music": { "id": "7000000000000000001", "title": "original sound - founder_one" },
+      "stats": { "diggCount": 4210, "shareCount": 310, "commentCount": 96, "playCount": 182000, "collectCount": 870 },
+      "statsV2": { "diggCount": "4210", "shareCount": "310", "commentCount": "96", "playCount": "182000", "collectCount": "870", "repostCount": "12" },
+      "challenges": [{ "id": "1", "title": "saas" }],
+      "duetEnabled": true,
+      "isAd": false
+    },
+    {
+      "id": "7440000000000000002",
+      "desc": "POV: the marketing team found out the ad was running on the wrong landing page",
+      "createTime": 1764300000,
+      "video": {
+        "duration": 12,
+        "cover": "https://p16-sign.tiktokcdn-us.com/obj/tos-useast5-p-0000-tx/cover_b?x-expires=1764500000&x-signature=REDACTED"
+      },
+      "author": { "id": "6800000000000000002", "uniqueId": "skit_account", "nickname": "Skits & Co" },
+      "statsV2": { "diggCount": "98100", "shareCount": "7700", "commentCount": "1200", "playCount": "1800000", "collectCount": "4300" }
+    },
+    {
+      "id": "7440000000000000003",
+      "desc": "an ad",
+      "isAd": true,
+      "author": { "uniqueId": "" },
+      "stats": { "playCount": 10 }
+    },
+    {
+      "id": "not-a-video",
+      "author": { "uniqueId": "someone" },
+      "stats": { "playCount": 10 }
+    }
+  ]
+}

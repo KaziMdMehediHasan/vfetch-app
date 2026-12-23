@@ -1,0 +1,109 @@
+{
+  "data": {
+    "search_by_raw_query": {
+      "search_timeline": {
+        "timeline": {
+          "instructions": [
+            {
+              "type": "TimelineAddEntries",
+              "entries": [
+                {
+                  "entryId": "tweet-1860000000000000001",
+                  "sortIndex": "REDACTED",
+                  "content": {
+                    "entryType": "TimelineTimelineItem",
+                    "itemContent": {
+                      "itemType": "TimelineTweet",
+                      "tweet_results": {
+                        "result": {
+                          "__typename": "Tweet",
+                          "rest_id": "1860000000000000001",
+                          "core": {
+                            "user_results": {
+                              "result": {
+                                "__typename": "User",
+                                "rest_id": "900000000000000001",
+                                "core": { "screen_name": "builder_dev", "name": "Builder Dev", "created_at": "Mon Jan 01 00:00:00 +0000 2018" },
+                                "legacy": { "followers_count": 12000, "screen_name": "builder_dev", "name": "Builder Dev" }
+                              }
+                            }
+                          },
+                          "views": { "count": "1240000", "state": "EnabledWithCount" },
+                          "legacy": {
+                            "created_at": "Sat Nov 29 14:02:11 +0000 2026",
+                            "full_text": "I rebuilt our whole CRM in a weekend with the new release. Here is the demo https://t.co/REDACTED",
+                            "favorite_count": 9800,
+                            "reply_count": 310,
+                            "retweet_count": 1400,
+                            "quote_count": 220,
+                            "bookmark_count": 2700,
+                            "lang": "en",
+                            "extended_entities": {
+                              "media": [
+                                {
+                                  "id_str": "1860000000000000000",
+                                  "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/1860000000000000000/pu/img/REDACTED.jpg",
+                                  "type": "video",
+                                  "video_info": {
+                                    "aspect_ratio": [9, 16],
+                                    "duration_millis": 41500,
+                                    "variants": [{ "bitrate": 2176000, "content_type": "video/mp4", "url": "https://video.twimg.com/ext_tw_video/REDACTED.mp4" }]
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "tweet-1860000000000000002",
+                  "content": {
+                    "itemContent": {
+                      "tweet_results": {
+                        "result": {
+                          "__typename": "Tweet",
+                          "rest_id": "1860000000000000002",
+                          "core": { "user_results": { "result": { "rest_id": "900000000000000002", "legacy": { "screen_name": "text_only", "name": "Text Only" } } } },
+                          "views": { "count": "500" },
+                          "legacy": { "full_text": "just words, no video", "favorite_count": 3, "reply_count": 0, "retweet_count": 0, "entities": { "hashtags": [] } }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "tweet-1860000000000000003",
+                  "content": {
+                    "itemContent": {
+                      "tweet_results": {
+                        "result": {
+                          "__typename": "TweetWithVisibilityResults",
+                          "tweet": {
+                            "rest_id": "1860000000000000003",
+                            "core": { "user_results": { "result": { "rest_id": "900000000000000003", "legacy": { "screen_name": "old_shape", "name": "Old Shape" } } } },
+                            "views": { "count": "77000" },
+                            "legacy": {
+                              "created_at": "Fri Nov 28 09:00:00 +0000 2026",
+                              "full_text": "physics explained in 30 seconds",
+                              "favorite_count": 1200,
+                              "reply_count": 40,
+                              "retweet_count": 90,
+                              "extended_entities": { "media": [{ "type": "video", "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/3/pu/img/REDACTED.jpg", "video_info": { "duration_millis": 30000 } }] }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

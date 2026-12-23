@@ -1,0 +1,1 @@
+{"errors":[{"message":"Rate limit exceeded","code":88}],"data":{"search_by_raw_query":{"search_timeline":{"timeline":{"instructions":[{"entries":[{"content":{"itemContent":{"tweet_results":{"result":{"rest_id":"1860000000000000009","legacy":{"extended_entities":{"media":"not a list"},"favorite_count":"NaN"},"views":{"count":{}},"core":{"user_results":{"result":null}}}}}}}]}]}}}}}

@@ -1,0 +1,39 @@
+{
+  "code": 0,
+  "msg": "OK",
+  "request_id": "REDACTED",
+  "data": {
+    "pagination": { "page": 1, "size": 20, "total": 40, "has_more": true },
+    "videos": [
+      {
+        "item_id": "7430000000000000011",
+        "title": "Teaching a 5-year-old how a rocket engine works #science #education",
+        "cover": "https://p16-sign-sg.tiktokcdn.com/tos-alisg-p-0037/cover_cc1~tplv-noop.image?x-expires=1764500000&x-signature=REDACTED",
+        "duration": 48,
+        "item_url": "https://www.tiktok.com/@science_teacher/video/7430000000000000011",
+        "region": "US",
+        "like": 25300,
+        "comment": 410,
+        "share": 1900,
+        "country_code": "US",
+        "industry_info": { "id": 1, "value": "Education" }
+      },
+      {
+        "item_id": "7430000000000000012",
+        "title": "",
+        "cover": "https://p16-sign-sg.tiktokcdn.com/tos-alisg-p-0037/cover_cc2~tplv-noop.image?x-expires=1764500000&x-signature=REDACTED",
+        "duration": 15,
+        "item_url": "https://www.tiktok.com/@brand_two/video/7430000000000000012",
+        "region": "GB",
+        "like": 1200,
+        "comment": 8,
+        "share": 30
+      },
+      {
+        "item_id": "7430000000000000013",
+        "cover": "https://p16-sign-sg.tiktokcdn.com/tos-alisg-p-0037/cover_cc3?x-signature=REDACTED"
+      }
+    ],
+    "hashtags": [{ "hashtag_id": "1", "hashtag_name": "saas", "publish_cnt": 1000, "video_views": 2000000 }]
+  }
+}

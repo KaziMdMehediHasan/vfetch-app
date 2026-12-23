@@ -1,0 +1,6 @@
+node_modules/
+out/
+release/
+preview/
+*.tsbuildinfo
+.DS_Store

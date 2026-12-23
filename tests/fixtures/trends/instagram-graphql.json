@@ -1,0 +1,28 @@
+{
+  "data": {
+    "xdt_api__v1__clips__home__connection_v2": {
+      "edges": [
+        {
+          "node": {
+            "media": {
+              "pk": "3500000000000000004",
+              "code": "DAbcdEf0004",
+              "taken_at": 1764380000,
+              "media_type": 2,
+              "video_duration": 15,
+              "play_count": 88000,
+              "like_count": 5100,
+              "comment_count": 70,
+              "caption": { "text": "Why your landing page converts at 1% (marketing teardown)" },
+              "user": { "pk": "100000004", "username": "growth_gal", "full_name": "Growth Gal" },
+              "image_versions2": { "candidates": [{ "width": 1080, "height": 1920, "url": "https://scontent.cdninstagram.com/v/t51.2885-15/thumb_d.jpg?oe=REDACTED" }] }
+            }
+          },
+          "cursor": "REDACTED"
+        }
+      ],
+      "page_info": { "has_next_page": true, "end_cursor": "REDACTED" }
+    }
+  },
+  "extensions": { "is_final": true }
+}

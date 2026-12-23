@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "media": {
+        "pk": "3500000000000000001",
+        "id": "3500000000000000001_100000001",
+        "code": "DAbcdEf0001",
+        "taken_at": 1764350000,
+        "media_type": 2,
+        "product_type": "clips",
+        "video_duration": 27.4,
+        "play_count": 540000,
+        "ig_play_count": 540000,
+        "like_count": 31200,
+        "comment_count": 420,
+        "reshare_count": 1800,
+        "caption": { "pk": "1", "text": "3 Notion templates every founder needs (link in bio) #notion #saas #productivity" },
+        "user": { "pk": "100000001", "username": "creator_alpha", "full_name": "Creator Alpha", "is_verified": true },
+        "image_versions2": {
+          "candidates": [
+            { "width": 640, "height": 1136, "url": "https://scontent.cdninstagram.com/v/t51.2885-15/thumb_a_640.jpg?_nc_cat=1&oe=REDACTED&oh=REDACTED" },
+            { "width": 1080, "height": 1920, "url": "https://scontent.cdninstagram.com/v/t51.2885-15/thumb_a_1080.jpg?_nc_cat=1&oe=REDACTED&oh=REDACTED" }
+          ]
+        },
+        "video_versions": [{ "type": 101, "url": "https://scontent.cdninstagram.com/o1/v/t16/f2/m86/REDACTED.mp4" }],
+        "clips_metadata": { "music_info": null }
+      },
+      "layout_type": "one_by_one"
+    },
+    {
+      "media": {
+        "pk": "3500000000000000002",
+        "code": "DAbcdEf0002",
+        "taken_at": 1764200000,
+        "media_type": 1,
+        "like_count": 50,
+        "comment_count": 2,
+        "caption": { "text": "a photo, not a video" },
+        "user": { "username": "photo_person" },
+        "image_versions2": { "candidates": [{ "width": 1080, "height": 1080, "url": "https://scontent.cdninstagram.com/photo.jpg" }] }
+      }
+    },
+    {
+      "media": {
+        "pk": "3500000000000000003",
+        "code": "DAbcdEf0003",
+        "taken_at": 1764100000,
+        "media_type": 2,
+        "video_duration": 58,
+        "play_count": 2100000,
+        "like_count": 160000,
+        "comment_count": 2300,
+        "caption": null,
+        "user": { "username": "creator_beta", "full_name": "Beta" },
+        "image_versions2": { "candidates": [{ "width": 720, "height": 1280, "url": "https://scontent.cdninstagram.com/v/t51.2885-15/thumb_c.jpg?oe=REDACTED" }] }
+      }
+    }
+  ],
+  "paging_info": { "max_id": "REDACTED", "more_available": true },
+  "status": "ok"
+}

@@ -1,0 +1,317 @@
+{
+  "statusCode": 0,
+  "hasMore": true,
+  "itemList": [
+    {
+      "AIGCDescription": "",
+      "CategoryType": 101,
+      "IsHDBitrate": false,
+      "ShowAIGC": true,
+      "author": {
+        "id": "7535104339200000000",
+        "uniqueId": "founder_one",
+        "nickname": "Founder One",
+        "verified": false
+      },
+      "authorStats": {
+        "diggCount": 62200,
+        "followerCount": 99900,
+        "followingCount": 9,
+        "friendCount": 0,
+        "heart": 1900000,
+        "heartCount": 1900000,
+        "videoCount": 145
+      },
+      "authorStatsV2": {
+        "diggCount": "62200",
+        "followerCount": "99900",
+        "followingCount": "9",
+        "friendCount": "0",
+        "heart": "1900000",
+        "heartCount": "1900000",
+        "videoCount": "145"
+      },
+      "challenges": [
+        {
+          "coverLarger": "",
+          "coverMedium": "",
+          "coverThumb": "",
+          "desc": "REDACTED_desc",
+          "id": "229207",
+          "profileLarger": "",
+          "profileMedium": "",
+          "profileThumb": "",
+          "title": "REDACTED_title"
+        },
+        {
+          "coverLarger": "",
+          "coverMedium": "",
+          "coverThumb": "",
+          "desc": "REDACTED_desc",
+          "id": "42164",
+          "profileLarger": "",
+          "profileMedium": "",
+          "profileThumb": "",
+          "title": "REDACTED_title"
+        },
+        {
+          "coverLarger": "",
+          "coverMedium": "",
+          "coverThumb": "",
+          "desc": "REDACTED_desc",
+          "id": "7121271864000000000",
+          "profileLarger": "",
+          "profileMedium": "",
+          "profileThumb": "",
+          "title": "REDACTED_title"
+        },
+        {
+          "coverLarger": "",
+          "coverMedium": "",
+          "coverThumb": "",
+          "desc": "REDACTED_desc",
+          "id": "84715653",
+          "profileLarger": "",
+          "profileMedium": "",
+          "profileThumb": "",
+          "title": "REDACTED_title"
+        }
+      ],
+      "collected": false,
+      "createTime": 1791005105,
+      "desc": "How we cut our SaaS onboarding from 9 steps to 2 #saas #startup",
+      "digged": false,
+      "diversificationId": 10045,
+      "duetDisplay": 0,
+      "duetEnabled": true,
+      "forFriend": false,
+      "id": "7692308313200000000",
+      "isAd": false,
+      "isProhibited": false,
+      "isReviewing": false,
+      "itemCommentStatus": 0,
+      "item_control": {
+        "can_repost": true
+      },
+      "officalItem": false,
+      "originalItem": false,
+      "penaltyContext": {
+        "arb_content_safety_status": 102,
+        "aweme_type": 0,
+        "conclu_calculated_time": 1796181481503,
+        "conclu_lifecycle_reason": 1101,
+        "conclu_lifecycle_status": 1100,
+        "conclu_refine_reason": 1101,
+        "display_penalty_type": 0,
+        "display_policy": 0,
+        "display_ui_type": 0,
+        "ec_global_verdict": 1,
+        "is_visitor_owner": false,
+        "reviewed": 0,
+        "status": 102,
+        "tns_status": 102,
+        "video_status": 10
+      },
+      "privateItem": false,
+      "secret": false,
+      "shareEnabled": true,
+      "stats": {
+        "collectCount": 24400,
+        "commentCount": 3767,
+        "diggCount": 253500,
+        "playCount": 3700000,
+        "shareCount": 4050
+      },
+      "statsV2": {
+        "collectCount": "24401",
+        "commentCount": "3767",
+        "diggCount": "253500",
+        "playCount": "3700000",
+        "repostCount": "0",
+        "shareCount": "4050"
+      },
+      "stitchDisplay": 0,
+      "stitchEnabled": true,
+      "textLanguage": "bn",
+      "textTranslatable": true,
+      "video": {
+        "bitrate": 586929,
+        "codecType": "REDACTED_codecType",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/REDACTED_30?x-expires=1764500000&x-signature=REDACTED",
+        "definition": "REDACTED_definition",
+        "downloadAddr": "https://v16-webapp-prime.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/o4nidkJhIt4CqCYAYAlBfAmIiCAiQVEwZ201EG/REDACTED_31?x-expires=1764500000&x-signature=REDACTED",
+        "duration": 187,
+        "dynamicCover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/REDACTED_32?x-expires=1764500000&x-signature=REDACTED",
+        "encodeUserTag": "",
+        "encodedType": "normal",
+        "format": "REDACTED_format",
+        "height": 576,
+        "id": "7692308313200000000",
+        "originCover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/REDACTED_33?x-expires=1764500000&x-signature=REDACTED",
+        "playAddr": "https://v16-webapp-prime.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/oUGdAAJREqQXdiE17YifAAwTYkNHimItINB4CC/REDACTED_34?x-expires=1764500000&x-signature=REDACTED",
+        "ratio": "540p",
+        "size": 13761358,
+        "videoID": "REDACTED_videoID",
+        "videoQuality": "lower",
+        "width": 1024
+      }
+    },
+    {
+      "AIGCDescription": "",
+      "CategoryType": 120,
+      "IsHDBitrate": false,
+      "ShowAIGC": true,
+      "author": {
+        "id": "7417045429700000000",
+        "uniqueId": "skit_account",
+        "nickname": "Skits & Co"
+      },
+      "authorStats": {
+        "diggCount": 5562,
+        "followerCount": 11600,
+        "followingCount": 24,
+        "friendCount": 0,
+        "heart": 633800,
+        "heartCount": 633800,
+        "videoCount": 308
+      },
+      "authorStatsV2": {
+        "diggCount": "5562",
+        "followerCount": "11600",
+        "followingCount": "24",
+        "friendCount": "0",
+        "heart": "633800",
+        "heartCount": "633800",
+        "videoCount": "308"
+      },
+      "challenges": [
+        {
+          "coverLarger": "",
+          "coverMedium": "",
+          "coverThumb": "",
+          "desc": "REDACTED_desc",
+          "id": "7461272070000000000",
+          "profileLarger": "",
+          "profileMedium": "",
+          "profileThumb": "",
+          "title": "REDACTED_title"
+        },
+        {
+          "coverLarger": "",
+          "coverMedium": "",
+          "coverThumb": "",
+          "desc": "REDACTED_desc",
+          "id": "7428606731800000000",
+          "profileLarger": "",
+          "profileMedium": "",
+          "profileThumb": "",
+          "title": "REDACTED_title"
+        },
+        {
+          "coverLarger": "",
+          "coverMedium": "",
+          "coverThumb": "",
+          "desc": "REDACTED_desc",
+          "id": "7703202894800000000",
+          "profileLarger": "",
+          "profileMedium": "",
+          "profileThumb": "",
+          "title": "REDACTED_title"
+        }
+      ],
+      "collected": false,
+      "createTime": 1793770859,
+      "desc": "POV: the marketing team found out the ad was running on the wrong landing page",
+      "digged": false,
+      "duetDisplay": 0,
+      "forFriend": false,
+      "id": "7704187147300000000",
+      "imagePost": {
+        "cover": {
+          "imageHeight": 1440,
+          "imageURL": {
+            "urlList": [
+              "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_43?x-expires=1764500000&x-signature=REDACTED",
+              "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_44?x-expires=1764500000&x-signature=REDACTED"
+            ]
+          },
+          "imageWidth": 1080
+        },
+        "images": [
+          {
+            "imageHeight": 1440,
+            "imageURL": {
+              "urlList": [
+                "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_45?x-expires=1764500000&x-signature=REDACTED",
+                "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_46?x-expires=1764500000&x-signature=REDACTED"
+              ]
+            },
+            "imageWidth": 1080
+          },
+          {
+            "imageHeight": 1440,
+            "imageURL": {
+              "urlList": [
+                "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_47?x-expires=1764500000&x-signature=REDACTED",
+                "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_48?x-expires=1764500000&x-signature=REDACTED"
+              ]
+            },
+            "imageWidth": 1080
+          }
+        ],
+        "shareCover": {
+          "imageHeight": 1440,
+          "imageURL": {
+            "urlList": [
+              "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_49?x-expires=1764500000&x-signature=REDACTED",
+              "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_50?x-expires=1764500000&x-signature=REDACTED"
+            ]
+          },
+          "imageWidth": 1080
+        },
+        "title": "REDACTED_title"
+      },
+      "isAd": false,
+      "isProhibited": false,
+      "isReviewing": false,
+      "itemCommentStatus": 0,
+      "item_control": {
+        "can_repost": true
+      },
+      "officalItem": false,
+      "originalItem": false,
+      "privateItem": false,
+      "secret": false,
+      "shareEnabled": true,
+      "stats": {
+        "collectCount": 8095,
+        "commentCount": 415,
+        "diggCount": 22600,
+        "playCount": 577300,
+        "shareCount": 2451
+      },
+      "statsV2": {
+        "collectCount": "8095",
+        "commentCount": "415",
+        "diggCount": "22600",
+        "playCount": "577300",
+        "repostCount": "0",
+        "shareCount": "2451"
+      },
+      "stitchDisplay": 0,
+      "textLanguage": "un",
+      "textTranslatable": false,
+      "titleLanguage": "un",
+      "titleTranslatable": false,
+      "video": {
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_55?x-expires=1764500000&x-signature=REDACTED",
+        "duration": 0,
+        "height": 0,
+        "id": "7704187147300000000",
+        "originCover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/REDACTED_56?x-expires=1764500000&x-signature=REDACTED",
+        "ratio": "",
+        "width": 0
+      }
+    }
+  ]
+}

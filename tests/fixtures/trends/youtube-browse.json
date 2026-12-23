@@ -1,0 +1,70 @@
+{
+  "responseContext": { "visitorData": "REDACTED" },
+  "onResponseReceivedActions": [
+    {
+      "appendContinuationItemsAction": {
+        "continuationItems": [
+          {
+            "richItemRenderer": {
+              "content": {
+                "videoRenderer": {
+                  "videoId": "dQw4w9WgXcQ",
+                  "thumbnail": {
+                    "thumbnails": [
+                      { "url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hq720.jpg?sqp=REDACTED", "width": 360, "height": 202 },
+                      { "url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hq720.jpg?sqp=REDACTED2", "width": 720, "height": 404 }
+                    ]
+                  },
+                  "title": { "runs": [{ "text": "We built a SaaS startup in 7 days (full tutorial)" }] },
+                  "longBylineText": { "runs": [{ "text": "Maker Channel", "navigationEndpoint": { "browseEndpoint": { "browseId": "UCxxxxxxxxxxxxxxxxxxxxxx", "canonicalBaseUrl": "/@makerchannel" } } }] },
+                  "publishedTimeText": { "simpleText": "3 days ago" },
+                  "lengthText": { "simpleText": "12:34" },
+                  "viewCountText": { "simpleText": "1,234,567 views" },
+                  "shortViewCountText": { "simpleText": "1.2M views" },
+                  "ownerText": { "runs": [{ "text": "Maker Channel", "navigationEndpoint": { "browseEndpoint": { "browseId": "UCxxxxxxxxxxxxxxxxxxxxxx", "canonicalBaseUrl": "/@makerchannel" } } }] },
+                  "navigationEndpoint": { "commandMetadata": { "webCommandMetadata": { "url": "/watch?v=dQw4w9WgXcQ" } } }
+                }
+              }
+            }
+          },
+          {
+            "richItemRenderer": {
+              "content": {
+                "shortsLockupViewModel": {
+                  "entityId": "shorts-shelf-item-aBcDeFgHiJk",
+                  "accessibilityText": "Quantum computing in 60 seconds, 4.5M views - play Short",
+                  "thumbnail": { "sources": [{ "url": "https://i.ytimg.com/vi/aBcDeFgHiJk/oar2.jpg?sqp=REDACTED", "width": 405, "height": 720 }] },
+                  "onTap": { "innertubeCommand": { "reelWatchEndpoint": { "videoId": "aBcDeFgHiJk" } } },
+                  "overlayMetadata": { "primaryText": { "content": "Quantum computing in 60 seconds" }, "secondaryText": { "content": "4.5M views" } }
+                }
+              }
+            }
+          },
+          {
+            "richItemRenderer": {
+              "content": {
+                "videoRenderer": {
+                  "videoId": "LiVeStReAm1",
+                  "title": { "runs": [{ "text": "A live stream without a view count" }] },
+                  "thumbnail": { "thumbnails": [{ "url": "https://i.ytimg.com/vi/LiVeStReAm1/hq720.jpg", "width": 360 }] }
+                }
+              }
+            }
+          },
+          {
+            "richItemRenderer": {
+              "content": {
+                "reelItemRenderer": {
+                  "videoId": "ReElItEm001",
+                  "headline": { "simpleText": "Marketing hook that got 2M views" },
+                  "thumbnail": { "thumbnails": [{ "url": "https://i.ytimg.com/vi/ReElItEm001/oar2.jpg", "width": 405 }] },
+                  "viewCountText": { "simpleText": "2M views" }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
